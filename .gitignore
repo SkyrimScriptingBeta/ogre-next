@@ -1,3 +1,6 @@
+.xmake
+compile_commands
+
 syntax: glob
 *.dll
 #*.vcxproj
